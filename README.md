@@ -36,7 +36,7 @@ dart test
 - `database.sql` : struktur database
 
 ## Anggota Kelompok
-1. Sela Sukmawati (567)
+1. Sela Sukmawati (220411567)
 2. Nurul Mutmainna (220411571)
 3. Nisa Aqila (220411572)
 4. Nanda (220411595)
